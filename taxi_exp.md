@@ -14,6 +14,7 @@ Daily taxi rides. Edited from the Taxi Expenses app.
 
 | Date | Paid | Note |
 |---|---:|---|
+| 2026-12-31 | 90 |  |
 
 ## Monthly totals
 
@@ -21,4 +22,4 @@ Daily taxi rides. Edited from the Taxi Expenses app.
 |---|---:|---:|
 | 2026-12 | 9 | 90 |
 
-**Rides total: 90 SAR (9 rides) · Paid: 0 · Payable: 90 SAR**
+**Rides total: 90 SAR (9 rides) · Paid: 90 · Payable: 0 SAR**
